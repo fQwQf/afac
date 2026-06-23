@@ -1,0 +1,12 @@
+data/**/*
+processed_data/**/*
+output/**/*
+logs/**/*
+.venv/**/*
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.DS_Store
+.env
